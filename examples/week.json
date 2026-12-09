@@ -1,0 +1,4 @@
+{"stock":{"projector":3},"bookings":[
+  {"item":"projector","start":"2026-12-10","end":"2026-12-14","units":2},
+  {"item":"projector","start":"2026-12-12","end":"2026-12-15","units":2}
+]}
